@@ -36,5 +36,3 @@ AyurSutra integrates **traditional Panchakarma practices** with **modern healthc
 ---
 
 
-   git clone https://github.com/AsmaShaik-27/AyurSutra.git
-   cd AyurSutra
